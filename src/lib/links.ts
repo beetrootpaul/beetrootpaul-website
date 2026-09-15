@@ -22,11 +22,11 @@ export const links: Link[] = [
 		href: 'https://bsky.app/profile/beetrootpaul.bsky.social',
 		icon: '/brands/bluesky-brands-solid_c44169.svg',
 	},
-	{
-		label: 'Cara',
-		href: 'https://cara.app/beetrootpaul',
-		icon: '/brands/cara-app-logo-circle_c44169.svg',
-	},
+	// {
+	// 	label: 'Cara',
+	// 	href: 'https://cara.app/beetrootpaul',
+	// 	icon: '/brands/cara-app-logo-circle_c44169.svg',
+	// },
 	{
 		label: 'GitHub',
 		href: 'https://github.com/beetrootpaul',

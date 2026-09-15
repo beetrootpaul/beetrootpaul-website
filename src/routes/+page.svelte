@@ -5,7 +5,7 @@
 	import { links } from '$lib/links.ts';
 
 	const haderBgImage = '/136_Winter_Cottage_-_without_watermark__x2_.png';
-	const logoImage = '/logo_640x640.png';
+	const logoImage = '/20260916_avatar_480.png';
 </script>
 
 <svelte:head>
@@ -98,8 +98,9 @@
 		img {
 			margin-top: -20px;
 			margin-bottom: 3px;
-			box-shadow: -1px 2px 1px #000000b5;
+			border: 1px solid var(--peach);
 			border-radius: 50%;
+			box-sizing: content-box;
 			width: 8rem;
 			height: 8rem;
 		}
