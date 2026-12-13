@@ -8,6 +8,7 @@ export type PortfolioEntry = {
 	// NOTE: Not used yet, but might be useful to have it already filled in.
 	slug: string;
 	title: string;
+	type: Array<'animation' | 'chiptune' | 'game' | 'oc' | 'pixel_art'>;
 	artwork:
 		| {
 				big: string;
@@ -21,7 +22,6 @@ export type PortfolioEntry = {
 		big: string;
 		alt?: string;
 	}>;
-	type: Array<'animation' | 'chiptune' | 'game' | 'oc' | 'pixel_art'>;
 	dateFinished: Date;
 	descriptionParagraphs: Array<
 		Array<{
@@ -34,6 +34,7 @@ export type PortfolioEntry = {
 		displateUrl?: string;
 		instagramUrl?: string;
 		itchUrl?: string;
+		githubUrl?: string;
 		lospecUrl?: string;
 		mastodonUrl?: string;
 		xUrl?: string;
@@ -42,6 +43,98 @@ export type PortfolioEntry = {
 };
 
 export const portfolioEntries: PortfolioEntry[] = [
+	{
+		slug: '169-infernal-fury',
+		title: 'Infernal Fury',
+		type: ['pixel_art', 'game', 'chiptune', 'oc'],
+		artwork: {
+			big: 'infernalfury_gameplay_wip_400.gif',
+			thumbnail: 'infernalfury_gameplay_wip_400.gif',
+		},
+		dateFinished: new Date('2024-08-15'),
+		descriptionParagraphs: [
+			[
+				{
+					text: 'My entry for ',
+				},
+				{
+					text: 'LOWREZJAM 2024',
+					linkUrl: 'https://itch.io/jam/lowrezjam-2024',
+				},
+				{
+					text: ', created in ',
+				},
+				{
+					text: 'my own ',
+					// bold: true,
+				},
+				{
+					text: 'BeetPx game framework',
+					linkUrl: 'https://beetpx.dev',
+					// bold: true,
+				},
+				{
+					text: '. In ',
+				},
+				{
+					text: '64x64 px resolution',
+					// bold: true,
+				},
+				{
+					text: ' as per game jam rules. Player movement inspired by the  ',
+				},
+				{
+					text: 'ScourgeBringer',
+					linkUrl: 'https://store.steampowered.com/app/1037020/ScourgeBringer/',
+				},
+				{
+					text: ' game. ',
+				},
+				{
+					text: 'Play it in a web browser on ',
+					bold: true,
+				},
+				{
+					text: 'beetrootpaul.itch.io/infernal-fury',
+					linkUrl: 'https://beetrootpaul.itch.io/infernal-fury',
+					bold: true,
+				},
+				{
+					text: ' 👾',
+					bold: true,
+				},
+			],
+		],
+		publications: {
+			githubUrl: 'https://github.com/beetrootpaul/infernal-fury/',
+			instagramUrl: 'https://www.instagram.com/p/C-dDsC-oJlR/',
+			itchUrl: 'https://beetrootpaul.itch.io/infernal-fury',
+			mastodonUrl: 'https://mastodon.art/@beetrootpaul/112932719637340143',
+			xUrl: 'https://x.com/beetrootpaul/status/1826998303248072900',
+		},
+		progress: [
+			// {
+			// 	big: 'infernalfury_test_movement.gif',
+			// 	alt: 'A test of the fight and movement.',
+			// },
+			{
+				big: 'infernalfury_tutorial.png',
+				alt: 'A tutorial screen.',
+			},
+			// {
+			// 	big: 'infernalfury_mockup_menu.png',
+			// 	alt: 'A mockup of the menu with requested accessibility options.',
+			// },
+			{
+				big: 'infernalfury_movement_prototype_800.gif',
+				alt: 'A prototype of the movement.',
+			},
+			{
+				big: 'infernalfury_upward_slash_concept.png',
+				alt: 'A quick draft of how the upward slash on enemies should allow player to mover upwards.',
+			},
+		],
+	},
 	{
 		slug: '155-dart-07',
 		title: 'Dart-07',
@@ -61,7 +154,7 @@ export const portfolioEntries: PortfolioEntry[] = [
 					linkUrl: 'https://www.lexaloffle.com/pico-8.php',
 				},
 				{
-					text: ' game, created for the ',
+					text: ' game in Lua, created for the ',
 				},
 				{
 					text: 'Basic Shmup Showcase jam',
@@ -78,7 +171,7 @@ export const portfolioEntries: PortfolioEntry[] = [
 					text: '.',
 				},
 				{
-					text: 'You can play it on ',
+					text: 'You can play it in a web browser on ',
 					bold: true,
 				},
 				{
@@ -103,6 +196,7 @@ export const portfolioEntries: PortfolioEntry[] = [
 				: []),
 		],
 		publications: {
+			githubUrl: 'https://github.com/beetrootpaul/dart-07',
 			instagramUrl: 'https://www.instagram.com/p/Cjamvvqo7y1/',
 			itchUrl: 'https://beetrootpaul.itch.io/dart-07',
 			xUrl: 'https://x.com/beetrootpaul/status/1578389963124637698',

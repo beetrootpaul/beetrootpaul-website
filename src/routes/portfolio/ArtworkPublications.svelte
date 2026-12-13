@@ -5,6 +5,7 @@
 	const { publications }: { publications: PortfolioEntry['publications'] } =
 		$props();
 
+	const githubLogo = '/brands/github-brands_c44169.svg';
 	const instagramLogo = '/brands/instagram-brands_c44169.svg';
 	const itchLogo = '/brands/itch-io-brands_c44169.svg';
 	const mastodonLogo = '/brands/mastodon-brands_c44169.svg';
@@ -26,6 +27,7 @@
 
 <div class="publications">
 	{@render publicationEl(publications.itchUrl, itchLogo, 'itch.io')}
+	{@render publicationEl(publications.githubUrl, githubLogo, 'GitHub')}
 	{@render publicationEl(publications.youtubeUrl, youtubeLogo, 'YouTube')}
 	{@render publicationEl(publications.xUrl, xLogo, 'X')}
 	{@render publicationEl(publications.instagramUrl, instagramLogo, 'Instagram')}
