@@ -324,7 +324,10 @@ export const portfolioEntries: PortfolioEntry[] = [
 		slug: '146-floating-windmill-2022',
 		title: 'Floating Windmill 2022',
 		artwork: {
-			youtubeUrl: 'https://youtu.be/ixob2Y0nDuE',
+			// The official share URL is https://youtube.com/shorts/n6J0nhhcCtE, but fslightbox does not work well
+			// with `/shorts/` URLs (and also expects `www.` if it is not a `youtu.be` short form). Therefore,
+			// I manually composed this apparently working URL, supported by fslightbox.
+			youtubeUrl: 'https://youtu.be/DzjY3PDzEho',
 			thumbnail: 'floatingwindmill2022_pixel_art_x1.gif',
 		},
 		type: ['animation', 'pixel_art', 'oc', 'chiptune'],
@@ -355,7 +358,7 @@ export const portfolioEntries: PortfolioEntry[] = [
 		publications: {
 			instagramUrl: 'https://www.instagram.com/p/CcNF_3-oIAr/',
 			xUrl: 'https://twitter.com/beetrootpaul/status/1513435753518452739',
-			youtubeUrl: 'https://youtu.be/ixob2Y0nDuE',
+			youtubeUrl: 'https://youtube.com/shorts/DzjY3PDzEho',
 		},
 		progress: [
 			{
@@ -657,39 +660,39 @@ export const portfolioEntries: PortfolioEntry[] = [
 			},
 		],
 	},
-	{
-		slug: '103-forgotten-planet',
-		title: 'Forgotten Planet',
-		artwork: {
-			big: 'forgottenplanet_x10.png',
-			thumbnail: 'forgottenplanet_x1.png',
-		},
-		type: ['pixel_art', 'oc'],
-		dateFinished: new Date('2021-10-09'),
-		descriptionParagraphs: [
-			[
-				{
-					text: 'Palette: ',
-				},
-				{
-					text: 'lospec.com/palette-list/slso8',
-					linkUrl: 'https://lospec.com/palette-list/slso8',
-				},
-			],
-		],
-		publications: {
-			displateUrl: 'https://displate.com/displate/5125008',
-			instagramUrl: 'https://www.instagram.com/p/CTnoxDAICJM/',
-			lospecUrl: 'https://lospec.com/gallery/beetrootpaul/forgotten-planet',
-			mastodonUrl: 'https://mastodon.art/@beetrootpaul/110067928858851883',
-			xUrl: 'https://twitter.com/nkoder/status/1436108746711777287',
-		},
-		progress: [
-			{
-				big: 'forgottenplanet_progress_01.png',
-			},
-		],
-	},
+	// {
+	// 	slug: '103-forgotten-planet',
+	// 	title: 'Forgotten Planet',
+	// 	artwork: {
+	// 		big: 'forgottenplanet_x10.png',
+	// 		thumbnail: 'forgottenplanet_x1.png',
+	// 	},
+	// 	type: ['pixel_art', 'oc'],
+	// 	dateFinished: new Date('2021-10-09'),
+	// 	descriptionParagraphs: [
+	// 		[
+	// 			{
+	// 				text: 'Palette: ',
+	// 			},
+	// 			{
+	// 				text: 'lospec.com/palette-list/slso8',
+	// 				linkUrl: 'https://lospec.com/palette-list/slso8',
+	// 			},
+	// 		],
+	// 	],
+	// 	publications: {
+	// 		displateUrl: 'https://displate.com/displate/5125008',
+	// 		instagramUrl: 'https://www.instagram.com/p/CTnoxDAICJM/',
+	// 		lospecUrl: 'https://lospec.com/gallery/beetrootpaul/forgotten-planet',
+	// 		mastodonUrl: 'https://mastodon.art/@beetrootpaul/110067928858851883',
+	// 		xUrl: 'https://twitter.com/nkoder/status/1436108746711777287',
+	// 	},
+	// 	progress: [
+	// 		{
+	// 			big: 'forgottenplanet_progress_01.png',
+	// 		},
+	// 	],
+	// },
 	{
 		slug: '126-bright-future',
 		title: 'Bright Future',
@@ -1152,40 +1155,40 @@ export const portfolioEntries: PortfolioEntry[] = [
 			},
 		],
 	},
-	{
-		slug: '032-ground-cumin',
-		title: 'Ground Cumin',
-		artwork: {
-			big: 'groundcumin_x8.png',
-			thumbnail: 'groundcumin_x1.png',
-		},
-		type: ['pixel_art', 'oc'],
-		dateFinished: new Date('2021-04-11'),
-		descriptionParagraphs: [
-			[
-				{
-					text: 'Just a 1-bit drawing of a tiny jar of ground cumin.',
-				},
-			],
-			[
-				{
-					text: 'Palette: ',
-				},
-				{
-					text: 'lospec.com/palette-list/bluerown-1bit',
-					linkUrl: 'https://lospec.com/palette-list/bluerown-1bit',
-				},
-			],
-		],
-		publications: {
-			displateUrl: 'https://displate.com/displate/5125077',
-			instagramUrl: 'https://www.instagram.com/p/CNib0j-nOi_/',
-			lospecUrl: 'https://lospec.com/gallery/beetrootpaul/ground-cumin',
-			mastodonUrl: 'https://mastodon.art/web/@beetrootpaul/109308786462574894',
-			xUrl: 'https://x.com/nkoder/status/1381333727658311683',
-		},
-		progress: [],
-	},
+	// {
+	// 	slug: '032-ground-cumin',
+	// 	title: 'Ground Cumin',
+	// 	artwork: {
+	// 		big: 'groundcumin_x8.png',
+	// 		thumbnail: 'groundcumin_x1.png',
+	// 	},
+	// 	type: ['pixel_art', 'oc'],
+	// 	dateFinished: new Date('2021-04-11'),
+	// 	descriptionParagraphs: [
+	// 		[
+	// 			{
+	// 				text: 'Just a 1-bit drawing of a tiny jar of ground cumin.',
+	// 			},
+	// 		],
+	// 		[
+	// 			{
+	// 				text: 'Palette: ',
+	// 			},
+	// 			{
+	// 				text: 'lospec.com/palette-list/bluerown-1bit',
+	// 				linkUrl: 'https://lospec.com/palette-list/bluerown-1bit',
+	// 			},
+	// 		],
+	// 	],
+	// 	publications: {
+	// 		displateUrl: 'https://displate.com/displate/5125077',
+	// 		instagramUrl: 'https://www.instagram.com/p/CNib0j-nOi_/',
+	// 		lospecUrl: 'https://lospec.com/gallery/beetrootpaul/ground-cumin',
+	// 		mastodonUrl: 'https://mastodon.art/web/@beetrootpaul/109308786462574894',
+	// 		xUrl: 'https://x.com/nkoder/status/1381333727658311683',
+	// 	},
+	// 	progress: [],
+	// },
 	{
 		slug: '020-pair-of-curly-brackets',
 		title: 'Pair of Curly Brackets',
